@@ -1,0 +1,60 @@
+import React from "react";
+import { Card, CardContent } from "@/components/ui/card";
+import { Button } from "@/components/ui/button";
+import { Mail, MapPin } from "lucide-react";
+
+export default function ProfileCard() {
+  return (
+    <div className="flex items-center justify-center min-h-screen bg-gray-100">
+      <Card className="w-[360px] overflow-hidden shadow-xl rounded-2xl">
+        {/* Background Image */}
+        <div
+          className="h-40 bg-cover bg-center"
+          style={{
+            backgroundImage: `url('/mnt/data/499f69e480742ae782c78f1fbaaf6010.jpg')`,
+          }}
+        ></div>
+
+        {/* Profile Section */}
+        <CardContent className="flex flex-col items-center -mt-12">
+          <img
+            src="/mnt/data/dac750082eebe4962e6e8ad6aecab1a8.jpg"
+            alt="Profile"
+            className="w-24 h-24 rounded-full border-4 border-white shadow-md"
+          />
+
+          <h2 className="text-xl font-semibold mt-4">Ann Lovefully</h2>
+          <p className="text-gray-500 text-center text-sm px-4">
+            Designer, cat lover, bookworm apple pie fanatic and nature enthusiast :)
+          </p>
+
+          <div className="flex gap-6 mt-3 text-gray-600">
+            <div className="flex items-center gap-1">
+              <MapPin size={16} />
+              <span className="text-sm">Hungary</span>
+            </div>
+            <div className="flex items-center gap-1">
+              <Mail size={16} />
+              <span className="text-sm">Send E-mail</span>
+            </div>
+          </div>
+
+          <div className="flex justify-around w-full mt-5 text-gray-700">
+            <div className="text-center">
+              <h3 className="text-lg font-bold">8,100</h3>
+              <p className="text-xs text-gray-500">Followers</p>
+            </div>
+            <div className="text-center">
+              <h3 className="text-lg font-bold">3,650</h3>
+              <p className="text-xs text-gray-500">Following</p>
+            </div>
+          </div>
+
+          <Button className="mt-6 w-full bg-green-500 hover:bg-green-600 text-white font-semibold">
+            Follow
+          </Button>
+        </CardContent>
+      </Card>
+    </div>
+  );
+}
